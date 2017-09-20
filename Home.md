@@ -7,3 +7,11 @@ protected $except = [
     'getSequence',
 ];
 `
+
+### Generating a New Application Key
+`
+protected $except = [
+    'getSequence',
+];
+`
+php artisan key:generate
