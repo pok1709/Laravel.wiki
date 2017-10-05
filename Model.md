@@ -6,3 +6,6 @@
 
 ### กำหนด Primary Key เอง หากไม่มี Filed ID
 `protected $primaryKey = ['sequence_code'];`
+
+### กำหนดชื่อ Table เอง
+`public $table = 'eform_al1706_opportunity_report';`
